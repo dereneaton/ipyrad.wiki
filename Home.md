@@ -8,7 +8,5 @@ We are still early in development now. List ideas here.
 * [[Parallel|Parallel]]
 
 ## Development docs
-Document core functions, and inputs and outputs of each step.
-* [[Step 1|Devel-Step1]]
-* [[Step 2|Devel-Step2]]
-* [[Step 3|Devel-Step3]]
+* [[Document core functions, and inputs and outputs of each step.|Core-Pipeline]]
+
