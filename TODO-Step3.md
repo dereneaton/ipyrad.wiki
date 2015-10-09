@@ -1,8 +1,2 @@
 # Reference Sequence Mapping
-Gotta figure out the best way to incorporate refseq mapping. Here are substeps of step 3:
-
-    derep_and_sort(data, sample, preview)
-Definitely after dereplication
-    cluster(data, sample, preview, noreverse, nthreads)
-    build_clusters(data, sample)
-    muscle_align(data, sample)
+Gotta figure out the best way to incorporate refseq mapping. Definitely after dereplication, but before or after clustering? Also, how to deal with return data from mapping. How to return both the successfully mapped reads in an intelligible way (can we preserve location information? That could be useful downstream), and also to return unmapped reads for de novo.
