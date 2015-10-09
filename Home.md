@@ -4,7 +4,6 @@ We are still early in development now. List ideas here.
 
 ## TODO list and ideas
 * [[Install and Config|install-and-config]]
-* [[Step 1|Step1]]
 * [[Step 3|TODO-Step3]]
 * [[Parallel|Parallel]]
 
