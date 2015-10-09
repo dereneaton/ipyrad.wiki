@@ -1,3 +1,7 @@
 Welcome to the _ipyrad_ wiki! 
 
 We are still early in development now. List ideas here. 
+
+## TODO list and ideas
+[[Install and Config|install-and-config]]
+[[Step 3|TODO-Step3]]
