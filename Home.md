@@ -5,7 +5,8 @@ We are still early in development now. List ideas here.
 ## TODO list and ideas
 * [[Install and Config|install-and-config]]
 * [[Step 3|TODO-Step3]]
-* [[Parallel|Parallel]]
+* [[Parallel|Parallel]]  
+* [[Ideas|Ideas]]
 
 ## Development docs
 * [[Document core functions, and inputs and outputs of each step.|Core-Pipeline]]
