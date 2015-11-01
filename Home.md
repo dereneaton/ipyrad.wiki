@@ -10,4 +10,4 @@ We are still early in development now. List ideas here.
 
 ## Development docs
 * [[Document core functions, and inputs and outputs of each step.|Core-Pipeline]]
-
+* [[Assembly object docs|Assembly-object]]
