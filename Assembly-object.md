@@ -14,3 +14,5 @@ You need to modify a couple different lines to properly add a parameter to an as
         ---------------------------------------------------------------------- 
         """),
 1. Finally you need to add a new elif to the set_params() function to actually pull in your new parameters. 
+
+1. NB: If you build and install a new version you need to completely cycle your notebook to get it to read the new library.
