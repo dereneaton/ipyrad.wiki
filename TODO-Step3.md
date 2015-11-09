@@ -1,4 +1,6 @@
 # Reference Sequence Mapping
+Requirements: Obviously the aligner in this case `smalt`. Also need access to samtools to pull out the mapped and unmapped reads. Can either do this by requiring pysam, or pulling in the samtools binary, I can't figure out which strategy is least distasteful.
+
 Gotta figure out the best way to incorporate refseq mapping. Definitely after dereplication, and probably before clustering. Also, how to deal with return data from mapping. How to return both the successfully mapped reads in an intelligible way (can we preserve location information? That could be useful downstream), and also to return unmapped reads for de novo.
 
 ## Test reference sequence file
