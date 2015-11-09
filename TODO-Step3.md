@@ -9,7 +9,7 @@ Gotta figure out the best way to incorporate refseq mapping. Definitely after de
 Try:
 * Filter reads
 * Take raw fastq
-* smalt map -n 8 -o <output> <input>
+* smalt map -n <numthreads> -o <output> <input>
 * convert to bam: samtools view -b wat.sam > wat.bam
 * sort bam: samtools sort -T wat -O bam <input> > <same_input>
 * index bam: samtools index <input> #by default creates a <input.idx> file
