@@ -7,7 +7,7 @@ Gotta figure out the best way to incorporate refseq mapping. Definitely after de
 Try:
 * Filter reads
 * Take raw fastq
-* smalt map -f samsoft -n 8 -o <output> <input>
+* smalt map -n 8 -o <output> <input>
 * convert to bam: samtools view -b wat.sam > wat.bam
 * sort bam: samtools sort -T wat -O bam <input> > <same_input>
 * index bam: samtools index <input> #by default creates a <input.idx> file
@@ -16,3 +16,6 @@ Try:
 Currently this writes out all the sequences read in. It should be possible to filter only those reads that map, as well as unmapped reads. It should also be desirable to output some location information, right now it only outputs sample name in the fq.
 
 Todo: test with real fastq input.
+
+## NB
+* Smalt `-a` flag will output explicit alignments and indicate deviation from reference. This could be useful.
