@@ -28,4 +28,5 @@ The second problem with ipyparallel is that it is very actively under developmen
 
 ### Gotchas ###
 This error means your cluster isn't running:
+
       UnboundLocalError: local variable 'ipyclient' referenced before assignment
