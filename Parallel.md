@@ -30,3 +30,6 @@ The second problem with ipyparallel is that it is very actively under developmen
 This error means your cluster isn't running:
 
       UnboundLocalError: local variable 'ipyclient' referenced before assignment
+
+This means you are attempting to .get() on a call to map_async() that returned an empty list:
+      AttributeError: 'list' object has no attribute 'get'
