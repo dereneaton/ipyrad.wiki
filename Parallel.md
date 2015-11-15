@@ -26,3 +26,6 @@ My main problem with ipyparallel is that you have to start the clusters outside 
 
 The second problem with ipyparallel is that it is very actively under development (It's in IPython 4.0 but not in 3.0). We should certainly develop ipyrad for the future release, but it would be a pain if ipyparallel changes too fast for us to keep up with it easily. 
 
+### Gotchas ###
+This error means your cluster isn't running:
+      UnboundLocalError: local variable 'ipyclient' referenced before assignment
