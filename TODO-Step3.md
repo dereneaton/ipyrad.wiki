@@ -6,14 +6,16 @@ Gotta figure out the best way to incorporate refseq mapping. Definitely after de
 ## Test reference sequence file
 * Do we generate this somehow or use a fragment from some other assembly? I'm going to test with a moderate sized zebra finch chromosome with hard masked repeats. Might want to think about what to actually do with low-complexity/repetitive regions.
 
-Try:
-* Filter reads
-* Take raw fastq
+This is how it works:
+* Filter reads (demultiplex and rawedit)
+* Enter step3
+ * Take raw fastq
 * smalt map -n <numthreads> -o <output> <input>
 * convert to bam: samtools view -b wat.sam > wat.bam
 * sort bam: samtools sort -T wat -O bam <input> > <same_input>
 * index bam: samtools index <input> #by default creates a <input.idx> file
 * write out fastq file: samtools bam2fq wat.bam > wat.fq
+ * This returns each file
 
 Currently this writes out all the sequences read in. It should be possible to filter only those reads that map, as well as unmapped reads. It should also be desirable to output some location information, right now it only outputs sample name in the fq.
 
@@ -21,3 +23,9 @@ Todo: test with real fastq input.
 
 ## NB
 * Smalt `-a` flag will output explicit alignments and indicate deviation from reference. This could be useful.
+It outputs a mangled .sam file with positional information like this:
+
+        QUERY:         77 AATTGATACAAATATTCC 94
+
+        REFERENCE:  181717161 AATTGATACAAATATTCC 181717178
+.sam file it writes is not parseable by samtools though.
