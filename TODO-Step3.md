@@ -36,6 +36,3 @@ It outputs a mangled .sam file with positional information like this:
 * Step3 could have an assembly_method toggle with three options: de_novo (default), reference, and hybrid (if we make a hybrid approach). Indexing only needs to be done for the second two approaches. 
 * Step3 reference assembly could create a new dir/ called reference, e.g. data1.dirs.reference
 * I suppose the index is a property of the Assembly object, but not of Sample objects... we could make the reference files available as an attribute of the Assembly object, e.g., data1.
-
-
- Since .smi and .sma files are created during step3 these could be put
