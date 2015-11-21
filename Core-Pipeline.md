@@ -11,13 +11,20 @@ Important files generated and specific config used by each step.
 ## Step 3 - Cluster reads within individuals
 **Out**
 * Dereplicated and sorted reads: \<work\>/edits/*.derep
-* \<work\>/edits/clust_\<tolerance\>/
+* \<work\>/clust_\<tolerance\>/
  * *.htemp     - FASTA file of unmatched searches (vsearch) 
  * *.utemp     - user defined output stats from vsearch 
  * *.clust.gz  - unaligned clusters
  * *.clustS.gz - Aligned clusters (post-muscle)
  * *s3_cluster_stats.txt
-
+* IFF reference sequence mapping
+ * \<work\>/refmapping/
+  * *.sam                          - Raw output of smalt mapping
+  * *.<mapped/unmapped>.bam        - bam files for mapped and unmapped reads
+  * *.sorted-<mapped/umapped>.bam  - sorted bam files for mapped and unmapped reads
+ * \<work\>/edits/*.fastq          - Updated fastq files in the edits dir to contain only unmapped reads
+ * \<work\>/clust_\<tolerance\>/
+  * *.clustsS.gz                   - Merged denovo clusters (post-muscle) and reference sequence aligned pileups.
 ## Step 4 - Joint estimation of H and E  
 **Out**  
 * Info to \<work\>/edits/clust_\<tolerance\>/s4_Pi_E_estimate.txt  
