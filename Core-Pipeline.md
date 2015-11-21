@@ -20,8 +20,8 @@ Important files generated and specific config used by each step.
 * IFF reference sequence mapping
  * \<work\>/refmapping/
   * *.sam                          - Raw output of smalt mapping
-  * *.<mapped/unmapped>.bam        - bam files for mapped and unmapped reads
-  * *.sorted-<mapped/umapped>.bam  - sorted bam files for mapped and unmapped reads
+  * *.\<mapped/unmapped\>.bam        - bam files for mapped and unmapped reads
+  * *.sorted-\<mapped/umapped\>.bam  - sorted bam files for mapped and unmapped reads
  * \<work\>/edits/*.fastq          - Updated fastq files in the edits dir to contain only unmapped reads
  * \<work\>/clust_\<tolerance\>/
   * *.clustsS.gz                   - Merged denovo clusters (post-muscle) and reference sequence aligned pileups.
