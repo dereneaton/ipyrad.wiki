@@ -25,6 +25,8 @@ Important files generated and specific config used by each step.
  * \<work\>/edits/*.fastq          - Updated fastq files in the edits dir to contain only unmapped reads
  * \<work\>/clust_\<tolerance\>/
   * *.clustsS.gz                   - Merged denovo clusters (post-muscle) and reference sequence aligned pileups.
+* Info to \<work\>/edits/clust_\<tolerance\>/s3_cluster_stats.txt
+
 ## Step 4 - Joint estimation of H and E  
 **Out**  
 * Info to \<work\>/edits/clust_\<tolerance\>/s4_Pi_E_estimate.txt  
@@ -42,6 +44,5 @@ Important files generated and specific config used by each step.
  * ordered consensus reads: \<work\>/edits/clust_\<tolerance\>/consens_\<outprefix\>/cat...  
  * vsearch matching output: \<work\>/edits/clust_\<tolerance\>/consens_\<outprefix\>/cat.utemp  
  * database of all clusters containing depth data: ...  
-
 
 
