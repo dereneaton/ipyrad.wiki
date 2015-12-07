@@ -1,8 +1,46 @@
 # Reference Sequence Mapping
-Requirements: Obviously the aligner in this case `smalt`. Also need access to samtools to pull out the mapped and unmapped reads. Can either do this by requiring pysam, or pulling in the samtools binary, I can't figure out which strategy is least distasteful.
+**Requirements**: 
+All these binaries are included in the default install of iPyrad.
+* `smalt`: This is the aligner we'll use to map reads to the reference sequence.
+* `samtools`: Manipulate sam/bam files. Sorting, indexing, exporting bam to fq (for unmapped reads), and outputting alignments (mpileup) for mapped reads.
+* `bedtools`: We use this to find all overlapping reads per individual so we can output explicit alignments for sequence mapped reads. 
 
-Gotta figure out the best way to incorporate refseq mapping. Definitely after dereplication, and probably before clustering. Also, how to deal with return data from mapping. How to return both the successfully mapped reads in an intelligible way (can we preserve location information? That could be useful downstream), and also to return unmapped reads for de novo.
+# Reference Sequence Mapping Process
+ - __NB:__ Reference sequence mapping pipeline __overwrites__ \<work\>/edits/*.fq.
+ - Here we copy the original post-step2() \*.fq files to \<work\>/edits/\*.fq. To recover these, and route around refseq mapping set `step3(force=True)` which will recover __all__ reads from the original .fq file.
 
+1. Index the reference sequence.
+ - Where is this done
+1. Per individual, map all reads to the reference sequence
+ - Where is this done
+ - `smalt` outputs a sam file of all reads, with info about mapping success, genomic region to which reads are mapped, and quality score.
+2. For unmapped reads
+ - where is this done
+ - `samtools` sort, index to bam, and write out to fastq format. Drop these back into the pyrad pipeline at the start of step 3.
+3. For mapped reads
+ - where is this done
+ - `samtools` sort, and index to bam format.
+ - `bedtools merge` identifies all reads from overlapping regions. bedtools output described by: Field 1 genomic region(i.e. chromosome), fields 2 and 3 are start and end regions.
+````
+     1       45230754        45230783
+     1       74956568        74956596
+     1       116202035       116202060
+     1       122618380       122618408
+````
+  - `samtools mpileup` for each fully overlapping region identified by `bedtools merge`, make a pilelup of all sequences within this region. Output looks like this:
+* F1 is genomic region
+* F2 is Base position
+* F3 is reference base
+* F4 is # of aligned reads at that position
+* F5 base at that position of aligned reads
+* F6 is base quality
+````
+1       116202049       G       22      ,,,,,,,,,,,,,,,,,,,,,,  iiiiiiiiiiiiiiiiiiiiii
+1       116202050       C       22      ,,,,,,,,,,,,,,,,,,,,,,  iiiiiiiiiiiiiiiiiiiiii
+1       116202051       C       22      ,,,,,,,,,,,,,,,,,,,,,,  iiiiiiiiiiiiiiiiiiiiii
+1       116202052       T       22      ,,,,,,,,,,,,,,,,,,,,,,  oooooooooooooooooooooo
+1       116202053       G       22      ,,,,,,,,,,,,,,,,,,,,,,  qqqqqqqqqqqqqqqqqqqqqq
+````
 ## Test reference sequence file
 * Do we generate this somehow or use a fragment from some other assembly? I'm going to test with a moderate sized zebra finch chromosome with hard masked repeats. Might want to think about what to actually do with low-complexity/repetitive regions.
 
