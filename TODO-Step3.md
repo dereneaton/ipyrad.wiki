@@ -68,6 +68,7 @@ It outputs a mangled .sam file with positional information like this:
         REFERENCE:  181717161 AATTGATACAAATATTCC 181717178
 .sam file it writes is not parseable by samtools though.
 
+*  [[Samtools mpileup debugging|samtools-pileup-hell]]
 
 ## Thoughts on organization/objects
 * The reference_sequence_path should be moved up in the params file ordering. I'm thinking it could be param 5. But maybe we should wait on reordering until after refseq branch is merged. 
