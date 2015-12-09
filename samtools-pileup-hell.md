@@ -29,4 +29,4 @@ You see something conspicuous. The number of aligned reads goes from 7 to 6, but
 
 My _hunch_ is that mpileup doesn't know what to do if a read terminates in a soft-clipped region, so it behaves non-deterministically. 
 
-[Fixed](https://www.biostars.org/p/168984/)
+[Fixed](https://www.biostars.org/p/168984/). `samtools mpileup -Q 0`, sites with base quality lower than 13 are filtered by default. If you get unlucky and your start/end token are filtered then that's your tough luck. Set to zero to see all bases.
