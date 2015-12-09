@@ -27,4 +27,4 @@ Now, if you look at the transition in the pileup from the 4th to the 3rd to last
 
 You see something conspicuous. The number of aligned reads goes from 7 to 6, but there is no terminating $ in the sequence string on the top line. WTF?!?!?
 
-My _hunch_ is that mpileup doesn't know what to do if a read terminates in a soft-clipped region, so it just gives up.
+My _hunch_ is that mpileup doesn't know what to do if a read terminates in a soft-clipped region, so it behaves non-deterministically. 
