@@ -11,7 +11,7 @@ Just a place to take notes on this fucked up problem. Samtools will output a 'pi
         1       3008465 T       4       ,,..    :@8>
         1       3008466 T       4       ,$,$.$.$        7<85
 
-Where '^' indicates the start of a new sequence and '$' indicates the termination of a sequence. Go look it up if you want to know what the rest means. Anyway, I'm having this problem where stacks of reads aren't all getting terminating symbols generated for them in the pileup, which makes it REALLY hard to translate a pileup back into a stack of sequences.
+Where '^' indicates the start of a new sequence and '$' indicates the termination of a sequence. [Samtools Docs have more info](http://samtools.sourceforge.net/pileup.shtml) if you want to know what the rest means. Anyway, I'm having this problem where stacks of reads aren't all getting terminating symbols generated for them in the pileup, which makes it REALLY hard to translate a pileup back into a stack of sequences.
 
 Here's a line from the sam file. If you see the sixth field is the 'cigar string' which describes how the sequence aligned. 46M6S means 46 matches and 6 soft-clipped bases (non-matches). 40M means 40 matches, so perfect match.
 
