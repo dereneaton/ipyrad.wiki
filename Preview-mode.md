@@ -3,10 +3,13 @@ iPyrad includes a preview mode for subsampling your data and running steps quick
 **NB:** You should definitely *NOT* run preview mode on any assembly step that has already completed a full run to your satisfaction. If you preview a step that has already completed the output files for this step will be overwritten by the output from preview. 
 
 ## run(preview=True)
-Passing `preview=True` to the top level run command will set preview mode for step1 only. This is probably the most common use case. If you subsample the raw data initially, then steps 2-7 should all run quickly. In this mode on real data here are approximate runtimes: 
-    step 1: ~4 minutes
-    step 2: < 2 minutes
-    step 3: ~1 minute/sample
+Passing `preview=True` to the top level run command will set preview mode for step1 only. This is probably the most common use case. If you subsample the raw data initially, then steps 2-7 should all run quickly. In this mode on a standard desktop with real data (1 plate/95 samples) here are approximate runtimes: 
+* step 1: < 5 minutes
+* step 2: < 2 minutes
+* step 3: ~ 90 minutes (~1 minute/sample)
+* step 4: < 2 minutes
+* step 5: ~ 60 minutes (< 1 minute/sample)
+* step 6:
 
 ## step1(preview=True)
 Running preview on step one will look at just one raw fastq file (or a pair in the case of paired-end). Before any demultiplexing happens step1 will take a subset of the raw data, the default length of this subset is 2,000,000 lines. On real data this will run in approximately 4 minutes on an average desktop. If you wish to subset more or less of the raw data for this step be aware that sizes < 1,000,000 lines will probably not adequately sample enough sequences per individual, so further steps may not work well.
