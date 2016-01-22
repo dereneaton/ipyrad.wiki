@@ -62,6 +62,21 @@ This is how the de novo handles PE/GBS: "The 1st and 2nd reads of PE ddRAD will 
 So in PE-ddRAD you just have to revcomp R2 and they will both be on the same strand. In GBS, on the other hand, you should revcomp R2, but then the pair (R1, R2) on this strand could still match with a different pair (R2, R1) on the complementary strand. Does that make sense?
 For vsearch, this means I concatenate (R1, rv(R2)) and search only for single strand hits in ddRAD, whereas I concatenate (R1, rv(R2)) and search with --strand=both for pairGBS."
 
+# Performance
+## Indexing
+Manakin Genome (1.12Gb)
+Skip - wordlen - time to index - percent mapped at 85% 
+-s 13 -k 13 - 1:00 - 2.04%
+-s 13 -k 16 - 2:45 - 2.17%
+-s 6 -k 13  - 1:30 - 1.15%
+-s 2 -k 13  - 3:17 - 0.00%
+-s 16 -k 16 - 2:21 - 3.27%
+-s 4 -k 16  - 7:23 - 1.71%
+
+Zebra Finch (1.22GB)
+
+## Mapping
+
 ## NB
 * Smalt `-a` flag will output explicit alignments and indicate deviation from reference. This could be useful.
 It outputs a mangled .sam file with positional information like this:
