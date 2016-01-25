@@ -4,11 +4,15 @@ iPyrad includes a preview mode for subsampling your data and running steps quick
 
 ## run(preview=True)
 Passing `preview=True` to the top level run command will set preview mode for step1 only. This is probably the most common use case. If you subsample the raw data initially, then steps 2-7 should all run quickly. In this mode on a standard desktop with real data (1 plate/95 samples) here are approximate runtimes: 
-* step 1: < 5 minutes
+* step 1:
+ * 500k < 2 minutes
+ * 1Mil ~ 5 minutes
 * step 2: 
- * 500K lines < 2 minutes
- * 4Mil lines ~15 minutes
-* step 3: ~ 90 minutes (~1 minute/sample)
+ * 500K < 2 minutes
+ * 1Mil ~6 minutes
+ * 4Mil ~15 minutes
+* step 3: 
+ * 500k ~ 90 minutes (~1 minute/sample)
 * step 4: < 2 minutes
 * step 5: ~ 60 minutes (< 1 minute/sample)
 * step 6:
