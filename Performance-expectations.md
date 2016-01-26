@@ -5,4 +5,9 @@ Test Data: 1 plate single end GBS, 94 mulitplexed samples. Raw data gzip 25GB.
 
 Test Bed: Mac Pro 2x2.4 GHz 6-Core Intel Xeon with 64GB 1333 DDR3 (not especially great).
 
-Step 1: 6.5 hrs
+* Step 1: 6.5 hrs
+```
+raw_file                               total_reads    cut_found  bar_matched
+D25GWACXX_6_fastq                        297132667    249086024    222233136
+```
+* Step 2: 3.5 hrs
