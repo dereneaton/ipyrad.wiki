@@ -1,0 +1,8 @@
+This page will help give you some idea of how long each step will take for various data types on different platforms.
+
+## GBS
+Test Data: 1 plate single end GBS, 94 mulitplexed samples. Raw data gzip 25GB.
+
+Test Bed: Mac Pro 2x2.4 GHz 6-Core Intel Xeon with 64GB 1333 DDR3 (not especially great).
+
+Step 1: 6.5 hrs
