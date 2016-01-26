@@ -3,7 +3,7 @@ iPyrad includes a preview mode for subsampling your data and running steps quick
 **NB:** You should definitely *NOT* run preview mode on any assembly step that has already completed a full run to your satisfaction. If you preview a step that has already completed the output files for this step will be overwritten by the output from preview. 
 
 ## run(preview=True)
-Passing `preview=True` to the top level run command will set preview mode for step1 only. This is probably the most common use case. If you subsample the raw data initially, then steps 2-7 should all run quickly. In this mode on a standard desktop with real data (1 plate/95 samples) here are approximate runtimes: 
+Passing `preview=True` to the top level run command will set preview mode for step1 only. This is probably the most common use case. If you subsample the raw data initially, then steps 2-7 should all run quickly. In this mode on a standard desktop with real data (1 plate/95 samples/~300 Million reads total) here are approximate runtimes: 
 * step 1:
  * 500k < 2 minutes
  * 1Mil ~ 5 minutes
