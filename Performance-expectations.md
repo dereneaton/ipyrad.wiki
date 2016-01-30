@@ -19,4 +19,9 @@ Test Data: 1 plate single end GBS, 94 mulitplexed samples. Raw data gzip 25GB.
 
 Test Bed: Cluster 40 core Intel Xeon 2.80GHz w/ 125GB main memory
 
-* Step 1: 
+* Step 1: <3 hrs
+```
+raw_file                               total_reads    cut_found  bar_matched
+D25GWACXX_6_fastq                        297132667    249086024    222233136
+```
+* Step 2:
