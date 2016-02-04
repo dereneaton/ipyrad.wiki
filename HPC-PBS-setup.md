@@ -27,7 +27,7 @@ conda install -c ipyrad ipyrad
 Because ipyrad is installed with conda, all required software will be installed locally, including Python 2.7, all required Python modules, and other dependencies such as MPI and HDF5. Because they are local you don't need to run any kind of `module load` command to load software that was installed by administrators on the system.  
 
 #### Connect interactively 
-Personally, I prefer working interactively (with qsub arg -I). The example below shows an example of using the CLI, but one could similarly open an interactive IPython session and use the API as well.
+Personally, I prefer working interactively (with qsub arg -I). The example below shows an example of using the CLI, but one could similarly open an interactive IPython session and use the API as well. Because assembling a data set in ipyrad can be split into several steps, one can login to a node with fast access but short wall times to do testing or to run fast-running steps (not step 3) on average sized data sets. 
 
 ```
 ## connect to the head node
