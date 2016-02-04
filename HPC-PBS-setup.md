@@ -75,7 +75,7 @@ Create a qsub script using a text editor:
 #PBS -q fas_high
 
 ### Specify N processors & N nodes.
-#PBS -l procs=40,tpn=1,mem=32gb
+#PBS -l nodes=2:ppn=8
 
 ### Specify wall-time
 #PBS -l walltime=72:00:00 
