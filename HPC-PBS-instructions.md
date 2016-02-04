@@ -1,5 +1,5 @@
 ### Working on HPC systems
-Below are directions for running ipyrad on a TORQUE based system (one that uses `qsub` to connect to computing nodes). There are two main ways of running jobs, either interactively or with a submission script. I show both ways below. 
+Below are directions for running ipyrad on a TORQUE based system (one that uses `qsub` to connect to computing nodes). There are two main ways of running jobs, either interactively or with a submission script. I show both ways below. Currently, to connect to multiple nodes you need to create an ipcluster profile (instructions here). This won't be necessary after the next update to ipyparallel. 
 
 #### First, install ipyrad locally
 ```
