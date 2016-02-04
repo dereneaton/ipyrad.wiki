@@ -41,7 +41,7 @@ screen
 ## in this example we connect to 3 nodes with 8 processors each
 ## for a total of 24 processors. You could also use additional -l 
 ## args to designate wall-time or memory allocation.
-qsub -I -q [queue-name] -l nodes=3:ppn=8 
+qsub -I -q [queue-name] -l nodes=3:ppn=8 -l walltime=24:00:00
 
 ## start a long-running ipyrad job. You need to use the --MPI arg
 ## for ipyrad to connect to processors split across multiple nodes.
