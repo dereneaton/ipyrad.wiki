@@ -33,8 +33,8 @@ Personally, I prefer working interactively (with qsub arg -I). The example below
 ## connect to the head node
 ssh user@cluster
 
-## run the unix command screen so you can disconnect & reconnect 
-## from compute nodes later so you don't have to stay connected
+## run the unix command 'screen' so you're able to disconnect & reconnect 
+## from compute nodes. This way you don't have to stay connected.
 screen
 
 ## from the head node connect to compute nodes interactively
