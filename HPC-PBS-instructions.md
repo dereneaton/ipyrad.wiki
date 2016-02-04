@@ -6,8 +6,15 @@ Below are directions for running ipyrad on a TORQUE based system (one that uses 
 ## download miniconda
 wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
 
-## install miniconda
+## Install miniconda. Follow the directions, by default it will propose installing
+## to your home directory, which should be fine, e.g., `/home/user/miniconda2`
+## When asked yes/no whether to append the miniconda directory to $PATH, say yes.
 bash Miniconda-latest-Linux-x86_64.sh
+
+## You could now quit and reconnect, or just run the following command 
+## which reloads .bashrc so that miniconda will now be in your path. This
+## way the conda program can be found and run by calling conda.
+source ~/.bashrc
 
 ## upgrade conda
 conda upgrade conda
@@ -74,7 +81,7 @@ Create a qsub script using a text editor:
 #PBS -l walltime=72:00:00 
 
 ### Run the ipyrad job
-ipyrad -p params.txt -s 123
+ipyrad -p params.txt -s 123 --MPI
 ```
 
 Now submit the job with a qsub script
