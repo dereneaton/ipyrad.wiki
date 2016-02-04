@@ -5,7 +5,7 @@ We are still early in development now. List ideas here.
 * [[Janky install instructions|Installation]]
 * [[Guide to preview mode|Preview-mode]]
 * [[Average performance and timing|Performance-expectations]]
-* [[Using ipyrad on HPC|HPC PBS setup]]
+* [[Using ipyrad on HPC|HPC/PBS setup]]
 
 ## TODO list and ideas
 * [[Install and Config|install-and-config]]
