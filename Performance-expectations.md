@@ -25,3 +25,4 @@ raw_file                               total_reads    cut_found  bar_matched
 D25GWACXX_6_fastq                        297132667    249086024    222233136
 ```
 * Step 2: ~2 hours
+* Step 3: 2 days
