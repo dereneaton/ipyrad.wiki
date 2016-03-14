@@ -29,3 +29,4 @@ D25GWACXX_6_fastq                        297132667    249086024    222233136
 * Step 4: 1 hour
 * Step 5: 2-3 days
 * Step 6: 5 hours
+* Step 7: 15 minutes
