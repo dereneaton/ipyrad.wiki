@@ -24,7 +24,7 @@ Test Bed: Cluster 40 core Intel Xeon 2.80GHz w/ 125GB main memory
 raw_file                               total_reads    cut_found  bar_matched
 D25GWACXX_6_fastq                        297132667    249086024    222233136
 ```
-* Step 2: ~2 hours
+* Step 2: ~1 hours
 * Step 3: 2 days
 * Step 4: 1 hour
 * Step 5: 2-3 days
